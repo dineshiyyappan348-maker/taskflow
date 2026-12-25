@@ -1,0 +1,10 @@
+[project]
+name = "taskflow-ai-backend"
+version = "1.0.0"
+description = "TaskFlow AI FastAPI backend with Supabase, Google Gen AI SDK, LangGraph, and scikit-learn analytics."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+asyncio_mode = "auto"
